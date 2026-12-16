@@ -14,7 +14,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://SEU-PROJETO.vercel.app"),
+  metadataBase: new URL("https://somdebaixocusto.vercel.app"),
   title: "Som de Baixo Custo | Presets gratuitos para baixo",
   description:
     "Presets e IRs gratuitos para pedaleiras de baixo (Tank B, Zoom, Valeton), com testes e dicas de timbre sem gastar uma fortuna.",

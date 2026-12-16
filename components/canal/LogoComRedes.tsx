@@ -3,24 +3,14 @@ import { iconeSocial } from "@/lib/animacoes";
 
 type Props = {
   mostrarRedes: boolean;
-  esmaecido: boolean;
-  removido: boolean;
 };
 
 const estiloIcone =
   "block w-12 h-12 md:w-16 md:h-16 border rounded-full overflow-hidden bg-white hover:scale-105";
 
-export default function LogoComRedes({
-  mostrarRedes,
-  esmaecido,
-  removido,
-}: Props) {
+export default function LogoComRedes({ mostrarRedes }: Props) {
   return (
-    <div
-      className={`relative flex items-center justify-center shrink-0 transition-opacity duration-[1000ms] ease-in-out ${
-        esmaecido ? "opacity-0 pointer-events-none" : "opacity-100"
-      } ${removido ? "hidden" : ""}`}
-    >
+    <div className="relative flex items-center justify-center shrink-0">
       <a
         className={`${iconeSocial(mostrarRedes)} right-full mr-3 ${estiloIcone}`}
         href={LINK_YOUTUBE}

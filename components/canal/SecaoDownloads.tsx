@@ -7,10 +7,10 @@ export default function SecaoDownloads() {
 
   return (
     <>
-      <ApoieCanal />
       {presets.map((p) => (
         <PresetCard key={p.id} preset={p} />
       ))}
+      <ApoieCanal />
     </>
   );
 }
